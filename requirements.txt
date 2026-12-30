@@ -1,0 +1,7 @@
+# Exact Kaggle package versions were not auto-logged during the archived run.
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+matplotlib
